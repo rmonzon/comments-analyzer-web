@@ -118,9 +118,9 @@ export default function Footer() {
               <p className="text-gray-600 dark:text-gray-400 text-sm">
                 © {new Date().getFullYear()} YouTube Comments Analyzer by{" "}
                 <a
-                  href="https://www.linkedin.com/in/rriverom"
+                  href="https://www.raulrivero.dev"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className="font-medium text-gray-800 dark:text-gray-300 hover:text-black dark:hover:text-white transition-colors"
                 >
                   Raul Rivero
